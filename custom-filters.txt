@@ -1,0 +1,28 @@
+! Google Meet
+mail.google.com##+js(user-gmail-shortcuts-hints.js)
+meet.google.com##+js(user-googlemeet-keepiton.js)
+
+! Google Drive and Docs + etc
+drive.google.com##+js(user-theme-color.js, "fc413d")
+docs.google.com##+js(user-theme-color.js, "0ebc60", "spreadsheets")
+docs.google.com##+js(user-theme-color.js, "3186ff", "document")
+docs.google.com##+js(user-theme-color.js, "fed30c", "presentation")
+
+! Whatsapp
+web.whatsapp.com##+js(user-theme-color.js, "d9fdd3")
+web.whatsapp.com##+js(user-inject-style.js, header[data-testid=chatlist-header] { background-color: #d9fdd3 ! important; })
+
+! Other websites tweaks
+wheelofnames.com##+js(user-wheelofnames.js)
+draad.atlassian.net##+js(user-confluence-preventsidebar.js)
+claude.ai##+js(user-theme-color.js, "de7356")
+linkedin.com##+js(user-theme-color.js, "0077B5")
+trello.com##+js(user-theme-color.js, "005180")
+gemini.google.com##+js(user-theme-color.js, "1f1f1f")
+youtube.com##+js(user-theme-color.js, "ff0033")
+mail.google.com##+js(user-theme-color.js, "f8fafd")
+teams.live.com##+js(user-theme-color.js, "6d54cc")
+
+! Customise single element (example)
+! web.whatsapp.com##header[data-testid='chatlist-header']:style(background-color: #d9fdd3 !important)
+
