@@ -20,9 +20,9 @@ adding `javascript:` at the begin.
 
 | Scriptlet | What it does | Arguments |
 |-----------|--------------|-----------|
-| [user-confluence-preventsidebar.js](user-confluence-preventsidebar.js) | Stops the Confluence sidebar from opening when the mouse passes over the "Expand sidebar" button. |  |
-| [user-gmail-shortcuts-hints.js](user-gmail-shortcuts-hints.js) | Shows the keyboard shortcut under each Gmail toolbar button (Archive `e`, Reply `r`, Snooze `b`, ...). | |
-| [user-googlemeet-keepiton.js](user-googlemeet-keepiton.js) | Clicks "Stay in the call" for you when Google Meet asks if you are still there. | |
+| [user-confluence-preventsidebar.js](user-confluence-preventsidebar.js) | Stops the Confluence sidebar from opening when the mouse passes over the "Expand sidebar" button. | - |
+| [user-gmail-shortcuts-hints.js](user-gmail-shortcuts-hints.js) | Shows the keyboard shortcut under each Gmail toolbar button (Archive `e`, Reply `r`, Snooze `b`, ...). | - |
+| [user-googlemeet-keepiton.js](user-googlemeet-keepiton.js) | Clicks "Stay in the call" for you when Google Meet asks if you are still there. | - |
 | [user-inject-style.js](user-inject-style.js) | Adds a block of CSS to the page. | 1: The CSS rules, injected in a `<style>` tag |
 | [user-theme-color.js](user-theme-color.js) | Sets the page's `theme-color`, which colours the PWA title bar, and keeps it set if the site changes it. | 1: hex colour; 2 (optional): path to apply it to (custom filter rules in brave only handle domains, path is up to the script) |
-| [user-wheelofnames.js](user-wheelofnames.js) | Hides the info and controls panel on wheelofnames.com | none |
+| [user-wheelofnames.js](user-wheelofnames.js) | Hides the info and controls panel on wheelofnames.com | - |
