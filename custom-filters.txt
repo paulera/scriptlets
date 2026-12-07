@@ -10,7 +10,8 @@ docs.google.com##+js(user-theme-color.js, "fed30c", "presentation")
 
 ! Whatsapp
 web.whatsapp.com##+js(user-theme-color.js, "d9fdd3")
-web.whatsapp.com##+js(user-inject-style.js, header[data-testid=chatlist-header] { background-color: #d9fdd3 ! important; })
+web.whatsapp.com##+js(user-wa-toggle-chats.js)
+web.whatsapp.com##+js(user-inject-style.js, header[data-testid=chatlist-header] { background-color: #d9fdd3 !important; } header[data-testid=chatlist-header] svg { color: #161717 !important; })
 
 ! Other websites tweaks
 wheelofnames.com##+js(user-wheelofnames.js)
